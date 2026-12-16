@@ -472,6 +472,7 @@ function renderSources() {
     plainGroup('sources-checks', 'How far each text has been checked',
       para('', 'Read in full a second time against the printed page: On the Equilibrium of Planes, On Floating Bodies, the Stomachion, the Book of Lemmas, the Cattle Problem, the appendix to On the Sphere and Cylinder II, and the Fragments.'),
       para('', 'Not yet read in full a second time: On the Sphere and Cylinder, Measurement of a Circle, On Conoids and Spheroids, On Spirals, The Sand-Reckoner, Quadrature of the Parabola (machine-read, with every doubtful line looked up on the page) and the Method (typed from the page by one reader). Small errors may remain.'),
+      para('', 'Dots under letters, which mark uncertain readings, are approximate in the Method. They were judged by eye from the page image, and which letters carry a dot, especially in restored passages, has not been rechecked.'),
       para('', 'Heiberg’s notes on the manuscripts are given only for On the Equilibrium of Planes and On Floating Bodies.')),
     plainGroup('sources-limits', 'Figures and limits',
       para('', `This edition holds ${flatUnits.length} section${flatUnits.length === 1 ? '' : 's'} (propositions, letters, definitions and fragments) read from the printed page. Figures are redrawn as line art after Heiberg’s; they are not facsimiles. Figures from volume I were compared with the 1972 reprint only, not with a 1910 copy.`),
@@ -542,13 +543,13 @@ document.addEventListener('keydown', (e) => {
 window.addEventListener('hashchange', route);
 
 try {
-  const module = await import('./golearn.js?v=48b7333a');
+  const module = await import('./golearn.js?v=211be9f1');
   if (module.initGoLearn) goLearnBridge = await module.initGoLearn({ wordEvent: 'archimedes:word', currentUnit: () => currentSites, accountButton, savedButton });
   // Settings shows the familiarity switch only while signed in: redraw it when the sign-in changes under it
   goLearnBridge?.subscribe?.(() => { if (decodeURIComponent(location.hash.slice(1)) === '/settings') renderSettings(); });
 } catch (error) { console.info('GoLearn account and word tools are not available yet.', error); }
 try {
-  const response = await fetch('./data/archimedes.json?v=48b7333a');
+  const response = await fetch('./data/archimedes.json?v=211be9f1');
   if (!response.ok) throw new Error(`The text file returned ${response.status}.`);
   const data = await response.json();
   books = data.books || []; sources = data.sources || {}; DIVISIONS = data.divisions || [];

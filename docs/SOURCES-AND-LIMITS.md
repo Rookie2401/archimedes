@@ -14,6 +14,7 @@ Volumes I and II were read from images of the 1972 stereotype reprint. Its corri
 
 - Read in full a second time against the page: On the Equilibrium of Planes, On Floating Bodies (main text), Stomachion, Book of Lemmas, Cattle Problem, the appendix to On the Sphere and Cylinder II, the Fragments shown.
 - Not read in full a second time: On the Sphere and Cylinder, Measurement of a Circle, On Conoids and Spheroids, On Spirals, The Sand-Reckoner, Quadrature of the Parabola, The Method.
+- Dots under letters, which mark uncertain readings, are approximate in The Method. They were judged by eye from the page image, and which letters carry a dot, especially in restored passages, has not been rechecked.
 - Nothing has been reviewed by a classicist.
 - Heiberg's critical apparatus is given only for On the Equilibrium of Planes and On Floating Bodies.
 
