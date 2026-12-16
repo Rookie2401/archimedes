@@ -1,6 +1,6 @@
 # Archimedes in Greek
 
-A reading edition: Heiberg's Greek beside Heath's English, with the figures redrawn and GoLearn's word lookup. It is the built site, served by GitHub Pages from this branch.
+The works of Archimedes in the original language: Heiberg’s Greek (and Latin where the Greek is lost), with the figures redrawn and every word looked up by a tap. An edition of Biblia. It is the built site, served by GitHub Pages from this branch. There is no translation.
 
 Reader: https://rookie2401.github.io/archimedes/
 

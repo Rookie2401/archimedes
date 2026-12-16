@@ -5,7 +5,6 @@
 | Part | Source | Rights |
 |---|---|---|
 | Greek, and the Latin or German witnesses where the Greek is lost | J. L. Heiberg, *Archimedis opera omnia*, 2nd ed., Leipzig 1910 (I), 1913 (II), 1915 (III) | Public domain (Heiberg died in 1928) |
-| English | T. L. Heath, *The Works of Archimedes*, Cambridge 1897; *The Method of Archimedes*, Cambridge 1912 | Public domain (Heath died in 1940) |
 | Figures | Redrawn as line art after the figures Heiberg prints. Not facsimiles | Made for this edition |
 
 Volumes I and II were read from images of the 1972 stereotype reprint. Its corrigenda, which are in copyright, are not used, and no page image is published here. The First1KGreek files, which follow Mugler's edition of 1970–72, were used only to find places to look up on Heiberg's page. No reading is taken from them.
@@ -25,7 +24,6 @@ Volumes I and II were read from images of the 1972 stereotype reprint. Its corri
 - On the Equilibrium of Planes II 8 (188.18): Heiberg prints a sign that is not a letter; ☉ stands in for it.
 - On Floating Bodies I (318.5): θλιβλομένου is kept as printed. It is probably a misprint for θλιβομένου.
 - Where the Greek of On Floating Bodies is lost, Moerbeke's Latin stands, labelled. The Book of Lemmas survives only through Arabic and is given in Latin. Nothing is translated back into Greek.
-- No English: Stomachion; Assumption heading and opening remark in On the Sphere and Cylinder I; the Fragments.
 
 ## Attribution
 
