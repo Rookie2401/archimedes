@@ -127,6 +127,9 @@ h1, h2, h3, p { margin: 0; }
 .lib__group--current > .lib__head .lib__title { color: var(--accent-text); }
 .lib__native { margin-left: auto; color: var(--ink-soft); font: 1.02rem var(--greek); white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; flex: 0 1 auto; }
 .lib__group--1 > .lib__head .lib__native { font-size: 1.15rem; }
+/* "Book I" and "Book II" are never cut; on a phone a long work title wraps and its Greek title gives way */
+.lib__group--3 > .lib__head .lib__title { flex: none; }
+@media (max-width: 30rem) { .lib__group--2 > .lib__head .lib__title { white-space: normal; flex: 1 0 55%; } }
 .lib__meta { color: var(--ink-faint); font: 500 0.66rem var(--sans); letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; flex: none; min-width: 3.6rem; text-align: right; }
 .lib__children { margin-left: 0.9rem; padding-left: 1.1rem; border-left: 1px solid var(--rule-strong); margin-bottom: 0.4rem; }
 .lib__group--1 > .collapsible > .collapsible__inner > .lib__children { margin-left: 0.5rem; }

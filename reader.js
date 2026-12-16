@@ -543,13 +543,13 @@ document.addEventListener('keydown', (e) => {
 window.addEventListener('hashchange', route);
 
 try {
-  const module = await import('./golearn.js?v=211be9f1');
+  const module = await import('./golearn.js?v=025e3d18');
   if (module.initGoLearn) goLearnBridge = await module.initGoLearn({ wordEvent: 'archimedes:word', currentUnit: () => currentSites, accountButton, savedButton });
   // Settings shows the familiarity switch only while signed in: redraw it when the sign-in changes under it
   goLearnBridge?.subscribe?.(() => { if (decodeURIComponent(location.hash.slice(1)) === '/settings') renderSettings(); });
 } catch (error) { console.info('GoLearn account and word tools are not available yet.', error); }
 try {
-  const response = await fetch('./data/archimedes.json?v=211be9f1');
+  const response = await fetch('./data/archimedes.json?v=025e3d18');
   if (!response.ok) throw new Error(`The text file returned ${response.status}.`);
   const data = await response.json();
   books = data.books || []; sources = data.sources || {}; DIVISIONS = data.divisions || [];
