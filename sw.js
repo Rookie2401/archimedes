@@ -20,7 +20,7 @@
  * caches this app made are touched: the origin is shared with other apps on github.io. */
 'use strict';
 
-var BUILD_ID = 'db8288109a08';
+var BUILD_ID = '5df533101288';
 var DATA_ID = '2e21caca0ccf';
 var PRECACHE = [
   "./",
@@ -32,7 +32,6 @@ var PRECACHE = [
   "./assets/priors-data-BVNDi284.js",
   "./config.json",
   "./fonts/EB-Garamond-OFL.txt",
-  "./fonts/FONTS.md",
   "./fonts/eb-garamond-greek-400-italic.woff2",
   "./fonts/eb-garamond-greek-400-normal.woff2",
   "./fonts/eb-garamond-greek-600-normal.woff2",
