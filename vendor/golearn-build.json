@@ -1,0 +1,6 @@
+{
+  "source": "GoLearn",
+  "commit": "e47a943f136a42306e830fa76e618053e46e3b4d",
+  "esbuild": "0.28.2",
+  "serviceUrl": "https://go-v0.onrender.com"
+}

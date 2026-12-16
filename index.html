@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Read Archimedes in the Greek of Heiberg’s edition beside Heath’s English, proposition by proposition, with the figure kept in view.">
+  <meta name="theme-color" content="#f1e8d7">
+  <title>Archimedes — Ecclesia</title>
+  <script>try{var t=localStorage.getItem('ecclesia.archimedes.theme');if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark');if(localStorage.getItem('ecclesia.archimedes.marks')==='off')document.documentElement.setAttribute('data-level-marks','off');}catch(e){}</script>
+  <link rel="stylesheet" href="./reader.css?v=48b7333a">
+  <link rel="stylesheet" href="./golearn.css?v=48b7333a">
+  <script type="module" src="./reader.js?v=48b7333a"></script>
+</head>
+<body>
+  <div id="app"><p class="status" id="status" role="status" aria-live="polite">Opening the volume…</p></div>
+  <dialog id="diagram-dialog" class="diagram-dialog" aria-label="Enlarged diagram">
+    <form method="dialog"><button class="dialog-close" aria-label="Close enlarged diagram">×</button></form>
+    <figure><img id="large-diagram" alt=""><figcaption id="diagram-caption"></figcaption></figure>
+  </dialog>
+</body>
+</html>
